@@ -4,7 +4,7 @@
 
 # 目录
 
-- [0 关于 SuperCom](https://github.com/SuperStudio/SuperCom/wiki)
+- [0 关于 SuperPlugin](https://github.com/SuperStudio/SuperCom/wiki)
 - [1 上传插件](https://github.com/SuperStudio/SuperPlugins/wiki/10_UploadPlugin)
 
 
